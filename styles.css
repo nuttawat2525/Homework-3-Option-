@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.card::before {
+    content: 'x';
+    position: absolute;
+    font-size: 3rem;
+    top: -16px;
+    left: 4px;
+    color: #aaa;
+    text-shadow: 2px 2px 4px silver;
+}
+
+.card::after {
+    content: '9';
+    position: absolute;
+    font-size: 2rem;
+    top: -3px;
+    right: 65%;
+    background-color: red;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+}
+
+img {
+    width: 400px;
+    border: 1px solid gray;
+}
+
+h4 {
+    margin-top: -5px;
+    width: 400px;
+    border: 1px solid gray;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 30px;
+    padding-block: 5%;
+}
+
